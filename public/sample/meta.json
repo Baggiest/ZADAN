@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03T13:43:02.815831+00:00",
-  "latest_message_at": "2026-12-03T13:26:47+00:00",
-  "message_count": 110,
+  "updated_at": "2026-12-04T08:28:53.531286+00:00",
+  "latest_message_at": "2026-12-03T21:32:24+00:00",
+  "message_count": 111,
   "windows": {
     "24h": {
       "file": "counts-24h.csv",
-      "messages": 12,
-      "cities": 9
+      "messages": 9,
+      "cities": 4
     },
     "48h": {
       "file": "counts-48h.csv",
@@ -15,13 +15,13 @@
     },
     "72h": {
       "file": "counts-72h.csv",
-      "messages": 25,
-      "cities": 18
+      "messages": 21,
+      "cities": 12
     },
     "all": {
       "file": "counts.csv",
-      "messages": 110,
-      "cities": 47
+      "messages": 111,
+      "cities": 46
     }
   },
   "channel": "vahidonline",
