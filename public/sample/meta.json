@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T21:42:17.021245+00:00",
+  "updated_at": "2026-12-07T03:11:13.585844+00:00",
   "latest_message_at": "2026-12-06T20:44:39+00:00",
-  "message_count": 111,
+  "message_count": 110,
   "windows": {
     "24h": {
       "file": "counts-24h.csv",
@@ -20,7 +20,7 @@
     },
     "all": {
       "file": "counts.csv",
-      "messages": 111,
+      "messages": 110,
       "cities": 46
     }
   },
