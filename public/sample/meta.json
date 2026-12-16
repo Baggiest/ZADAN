@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T05:46:38.135038+00:00",
+  "updated_at": "2026-12-16T16:56:08.146150+00:00",
   "latest_message_at": "2026-12-15T23:48:21+00:00",
-  "message_count": 105,
+  "message_count": 98,
   "windows": {
     "24h": {
       "file": "counts-24h.csv",
@@ -20,8 +20,8 @@
     },
     "all": {
       "file": "counts.csv",
-      "messages": 105,
-      "cities": 40
+      "messages": 98,
+      "cities": 37
     }
   },
   "channel": "vahidonline",
