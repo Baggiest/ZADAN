@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-21T22:56:52.834542+00:00",
-  "latest_message_at": "2026-12-21T21:46:36+00:00",
-  "message_count": 107,
+  "updated_at": "2026-12-22T03:47:32.042438+00:00",
+  "latest_message_at": "2026-12-22T03:18:20+00:00",
+  "message_count": 108,
   "windows": {
     "24h": {
       "file": "counts-24h.csv",
-      "messages": 9,
+      "messages": 12,
       "cities": 11
     },
     "48h": {
       "file": "counts-48h.csv",
-      "messages": 19,
-      "cities": 14
+      "messages": 20,
+      "cities": 13
     },
     "72h": {
       "file": "counts-72h.csv",
-      "messages": 23,
+      "messages": 24,
       "cities": 17
     },
     "all": {
       "file": "counts.csv",
-      "messages": 107,
+      "messages": 108,
       "cities": 38
     }
   },
